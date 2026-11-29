@@ -9,7 +9,7 @@ Development Timeline
 <img width="600"  alt="Development Timeline" src="https://github.com/user-attachments/assets/27f8b0c4-c0ac-4dfd-9e63-01826d2d373a" />
 
 
-Frontend - Login Page Diagram
+Frontend - Signup Page Diagram
 
 <img width="600" alt="Frontend - Login Page Diagram" src="https://github.com/user-attachments/assets/e9a0591c-6823-48da-ab35-b854d18e4eca" />
 
