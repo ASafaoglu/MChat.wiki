@@ -1,7 +1,7 @@
 # **MChat**
 ### MChat is a web-based messaging service that aims to connect new and existing students in the University of Manchester.
 
-<img width="600" alt="Untitled design (1)" src="https://github.com/user-attachments/assets/09f06026-1d5b-4fd7-9ac8-50204be8eac2" /> 
+<img width="600" alt="MChat Logo" src="https://github.com/user-attachments/assets/09f06026-1d5b-4fd7-9ac8-50204be8eac2" /> 
 
 
 Development Timeline
@@ -9,19 +9,29 @@ Development Timeline
 <img width="600"  alt="Development Timeline" src="https://github.com/user-attachments/assets/27f8b0c4-c0ac-4dfd-9e63-01826d2d373a" />
 
 
+Frontend - Signup Page Design
+
+<img width="600" alt="Frontend - Signup Page Design" src="https://github.com/user-attachments/assets/b287a8b5-7542-45dc-a4cc-edcfed3ea44c" />
+
+
 Frontend - Signup Page Diagram
 
-<img width="600" alt="Frontend - Login Page Diagram" src="https://github.com/user-attachments/assets/e9a0591c-6823-48da-ab35-b854d18e4eca" />
-
-
-Frontend - DM Page Diagram
-
-<img width="600" alt="Frontend - DM Page Diagram" src="https://github.com/user-attachments/assets/81a6f66f-91c7-44af-a6b2-dcd95ddb3059" />
+<img width="600" alt="Frontend - Login Page Diagram" src="https://github.com/user-attachments/assets/ca0087fc-a6fa-492a-bd89-74937a6c209b" />
 
 
 Frontend - DM Page Design
 
 <img width="600"  alt="Frontend - DM Page Design" src="https://github.com/user-attachments/assets/fdd81927-8c9c-4b42-bc65-a527a1786aa6" />
+
+
+Frontend - Settings Page Design
+
+<img width="600" alt="Frontend - Settings Page Design" src="https://github.com/user-attachments/assets/56b0765b-8b65-4840-8388-72fa2296c086" />
+
+
+Frontend - DM Page Diagram
+
+<img width="600" alt="Frontend - Login Page Diagram" src="https://github.com/user-attachments/assets/32e3bd1f-60a8-4f72-8cd2-5d2645ff5cdf" />
 
 
 Backend - System Architecture Diagram
